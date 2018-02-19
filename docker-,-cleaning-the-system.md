@@ -9,4 +9,4 @@ install  ncdu
 `$ ncdu /`
 
 # clean out unused images etc.
-`$ docker-system-prune`
+`$ docker-system prune`
