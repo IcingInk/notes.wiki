@@ -40,6 +40,12 @@ COL is important for DISSCo
 
 ## One European Collection, DISSCo
 
+## Future-proofing data & digitisatiion
+
+1. 2D Image, ca 20MB / Specimen
+2. 3D Image, ca 200GB / Specimen
+
+
 
 
 
