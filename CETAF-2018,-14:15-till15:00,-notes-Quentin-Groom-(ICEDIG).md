@@ -7,7 +7,7 @@ funded by the Horizon 2020 Framework Programme of the European Union
 
 icedig.eu , https://www.helsinki.fi/en/conferences/transforming-natural-science-collections-for-the-digital-age
 
-Finnish Museum of Natural History LUOMUS, Leif
+Finnish Museum of Natural History LUOMUS, Leif Schulman ?
 
 ## Streams
 
@@ -33,6 +33,15 @@ WP6 - Data infrastructure
 
 ## Nästa Stream
 
-## Sista Stram
+## The Support Stream
+
+## ICEDIG opening conference
+5-6 March 2018
+Transforming ...
+
+DISSCO
+ca 140 institutions ...
+
+
 
 
