@@ -46,7 +46,7 @@ COL is important for DISSCo
 2. 3D Image, ca 200GB / Specimen
 
 ### Europe has the opportunity for scientific leadership at a global level
-nämner idigbio och ALA
+Nämner idigbio och ALA
 
 
 
