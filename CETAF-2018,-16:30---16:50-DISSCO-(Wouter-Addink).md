@@ -4,10 +4,33 @@ Distributed stem of Scientific Collection
 http://dissco.eu/
 
 ## European Collection Facilities
-> 1.5 billion specimens
-> 80% of worlds species ...
+1. > 1.5 billion specimens
+2. > 80% of worlds species ...
 
 ## DISSCo, a new european infrastructure
 114 National Facilities
 21 Countries
+
+## Added value of DISSCo
+2 kolumner
+'without dissco' vs 'with dissco'
+
+
+***
+CETAF:
+1. a 20-year network acting as a forum for discussion and advocacy
+DiSSCo
+1. an integrated research infrastructure providing data ...
+
+## DiSSCO science services
+
+1. e-science services.
+2. physical and remote access services.
+3. support & training services.
+
+
+
+
+
+***
 
