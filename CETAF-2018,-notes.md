@@ -41,14 +41,14 @@ Tools:
 ### Identifier 'sprint' (10/2017), url = biowikifarm
 1. Virtual sprint.
 2. semantic annotation
-BG Meise : pragmatic workflow for annotating collectors with links to semantic resources.
-experimentation with geographic information started .... ( more difficult)
+1. BG Meise : pragmatic workflow for annotating collectors with links to semantic resources.
+2. experimentation with geographic information started .... ( more difficult)
 
-3. Topic: specimen catalogue/index
-~ 22 million records in GBIF have GUID:s conforming with CETAF base URL:s
-only a part of them have a redirection to machine readable content implemented
-only partly RDF
-options for harvesting/cataloguing CETAF ID:s
+### Topic: specimen catalogue/index
+1. ~ 22 million records in GBIF have GUID:s conforming with CETAF base URL:s
+2. only a part of them have a redirection to machine readable content implemented
+3. only partly RDF
+4. options for harvesting/cataloguing CETAF ID:s
 
 experiments with https://www.blazegraph.com/ triple store, were successful
 harvesting large providers and storingn in blaze works well.
@@ -79,3 +79,5 @@ fråga om Monitoring: rött och grönt ...
 
 RDF, jag kan implementera endast 1 fält eller implementera alla ABCD-fälten ... men det för oss inte vidare ...
 
+RDF-compliant ? how many, ca. 5st
+CETAF-core .....
