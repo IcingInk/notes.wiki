@@ -40,3 +40,4 @@ handlar om att få hjälp med att översätta etiketter ...
 Synthesis+, project ... installation (control), they can find problematic .... or an online platform ... ?
 Folk kommer och går, får en kärntrupp.
 
+
