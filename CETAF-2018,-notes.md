@@ -24,4 +24,14 @@ Anton Güntsch starts
 - communication for scientists
 -- how to use stable ids.
 -- an article in Nature correspondence (May 2017)
+-- standapHerb Working group (Berlin , June 2017)
+-- SPNHC (Denver, june 2017)
+-- IBC (Shenzen, July 2017)
+-- GBIF nodes meeting (Helsinki, sept 2017)
+-- EUDAT conference (porto, january 2018)
+-- TDCG/SPNHC (Dunedin Aug/Sept 2018)
 
+Do ? Put it up on google, to sign by cetaf ?
+
+Tools:
+-- Poster and PPT slides available, please use them
