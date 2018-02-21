@@ -15,6 +15,14 @@ http://dissco.eu/
 2 kolumner
 'without dissco' vs 'with dissco'
 
+### Frågor:
+1. att dela innehål?  att dela teknisk plattform? ( technical infrastructure ... )
+2. pengarna är nationella ...
+3. hur ser de tekniska plattformarna ut bland deltagarna ... (114 facilities ... som deltar)
+4. finns gemensamt för 'storage' och 'beräkningar' - eudat ? ( https://eudat.eu/)
+
+
+
 
 ***
 CETAF:
