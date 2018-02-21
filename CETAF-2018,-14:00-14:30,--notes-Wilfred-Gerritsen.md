@@ -34,6 +34,20 @@ indexed 200 fields ....
 naturalis MediaLib (Photos, Videos, Drawings. 3-D Scans)
 using ABCD ....
 
+## Taxon Data Type
 
+Species checklist , hosted at Naturalis:
+1. Dutch species register ...
+
+## geoarea data type
+
+polygons encoded in GeoJSON-format
+
+## HTTP  Services Summary
+
+Mönster:
+base url + Data type {specimen, taxon, multimedia, geo, metadata } + dwca +  service name {query, find, count, getDistinctValues/} + query parameters
+
+example: http://api.biodiversitydata.nl/v2/specimen/
 
 
