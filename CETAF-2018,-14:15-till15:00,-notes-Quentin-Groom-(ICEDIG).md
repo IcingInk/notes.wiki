@@ -1,1 +1,28 @@
 # Quentin Groom (ICEDIG)
+
+## ICEDIG
+innovation and consolidation for large scale digisatioin of natural heritage
+
+funded by the Horizon 2020 Framework Programme of the European Union
+
+icedig.eu , https://www.helsinki.fi/en/conferences/transforming-natural-science-collections-for-the-digital-age
+
+Finnish Museum of Natural History LUOMUS, Leif
+
+### Streams
+
+1. The Technical Stream
+
+WP3 - Imaging and other physical extraction
+
+1. Task 3.1 automated mass 2D imaging
+1. Task 3.2 automated mass 3D imaging
+1. Task 3.3 potential robotics and automated warehousing ( jag: netherlands ?)
+1. Task 3.4 image quality control
+
+WP4 - Data Capture
+lead = Botanic Garden Meise
+
+task 4.3 : interoperability with institutional collection management systems
+
+
