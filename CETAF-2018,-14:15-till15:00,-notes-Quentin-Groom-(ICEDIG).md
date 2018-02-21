@@ -25,4 +25,6 @@ lead = Botanic Garden Meise
 
 task 4.3 : interoperability with institutional collection management systems
 
+WP5 - Citizen Science
+lead = University of Tartu
 
