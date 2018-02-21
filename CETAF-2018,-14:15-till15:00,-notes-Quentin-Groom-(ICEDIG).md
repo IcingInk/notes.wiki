@@ -9,7 +9,7 @@ icedig.eu , https://www.helsinki.fi/en/conferences/transforming-natural-science-
 
 Finnish Museum of Natural History LUOMUS, Leif
 
-### Streams
+## Streams
 
 1. The Technical Stream
 
@@ -21,10 +21,18 @@ WP3 - Imaging and other physical extraction
 1. Task 3.4 image quality control
 
 WP4 - Data Capture
-lead = Botanic Garden Meise
+1. lead = Botanic Garden Meise
 
 task 4.3 : interoperability with institutional collection management systems
 
 WP5 - Citizen Science
-lead = University of Tartu
+1. lead = University of Tartu
+
+WP6 - Data infrastructure 
+1. lead = Cardiff University
+
+## Nästa Stream
+
+## Sista Stram
+
 
