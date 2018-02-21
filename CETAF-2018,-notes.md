@@ -39,5 +39,8 @@ Tools:
 
 ### Identifier 'sprint' (10/2017), url = biowikifarm
 1. Virtual sprint.
+2. semantic annotation
+BG Meise : pragmatic workflow for annotating collectors with links to semantic resources.
+experimaentation with geographic information started .... ( more difficult)
 
 
