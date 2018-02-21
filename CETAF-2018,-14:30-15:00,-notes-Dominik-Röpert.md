@@ -19,5 +19,6 @@ användarna vill ha något svårare .... '(very) difficult handwriting'
 mission 'von runen und hieroglyphen'
 får statistik för 700 labels = gick fort ...
 
+använder 'gamification' , olika nivåer ....
 
 
