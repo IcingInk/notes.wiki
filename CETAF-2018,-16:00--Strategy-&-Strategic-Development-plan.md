@@ -35,6 +35,8 @@ Nämner darwin core and abcd ....
 ? Anton, synthesis+ covered there
 
 ### Action : safeguarding long-term data-storage, curation and longevity
+1.
+2. adopting processes for orphan databases or digital information
 
 sound like dissco
 more like an offer that can be used ....
