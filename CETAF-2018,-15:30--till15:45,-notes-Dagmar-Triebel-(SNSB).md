@@ -8,4 +8,18 @@ www,diversityworkbench.net
 http://diversityworkbench.net/Portal/Diversity_Workbench
 
 
+IndExs : bibliography of Exsiccatae
+
+1. SOAP Web Service (since 2007)
+2. REST Web Service (planning)
+
+
+Future:
+Cooperation with CETAF, DISSCo, EU projects Horizon 2020
+
+indexs.botanischestaatssammlung.de
+http://indexs.botanischestaatssammlung.de/
+
+
+
 
