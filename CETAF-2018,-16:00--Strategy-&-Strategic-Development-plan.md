@@ -38,6 +38,8 @@ Nämner darwin core and abcd ....
 1.
 2. adopting processes for orphan databases or digital information
 
-sound like dissco
+sound like dissco (dissco-storage)
 more like an offer that can be used ....
 impossible that every cetaf-org would use the same storage ....
+
+
