@@ -15,9 +15,27 @@ jacque and DINA-things. diversity workbench the same, are all part of this.
 1.
 2.
 3. Linking European , national and regional collections of specimens and data (checklists and databases)
+
+
 vad betyder (3) Ana förklarar, scratchboards 
 linkin specimens to other data ? 
 Detta = taxon level data to specimens ?
 taxonomic backbone that integrates everything ?
 
 Nämner darwin core and abcd .... 
+
+
+### Action : disseminating data and data processing standards, thesauri and controlled vocabularies
+1.
+2.
+3. Collating ... 
+4. -> ISTC borde inte vara ansvarig för detta ....
+
+
+? Anton, synthesis+ covered there
+
+### Action : safeguarding long-term data-storage, curation and longevity
+
+sound like dissco
+more like an offer that can be used ....
+impossible that every cetaf-org would use the same storage ....
