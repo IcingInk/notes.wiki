@@ -35,3 +35,7 @@ Do ? Put it up on google, to sign by cetaf ?
 
 Tools:
 -- Poster and PPT slides available, please use them
+-- ska finnas en film ?  på youtube ... hur hitta den ?
+
+- Identifier 'sprint' (10/2017), url = biowikifarm
+
