@@ -4,8 +4,8 @@ Distributed stem of Scientific Collection
 http://dissco.eu/
 
 ## European Collection Facilities
-1. > 1.5 billion specimens
-2. > 80% of worlds species ...
+1. \> 1.5 billion specimens
+2. \> 80% of worlds species ...
 
 ## DISSCo, a new european infrastructure
 114 National Facilities
