@@ -45,7 +45,7 @@ COL is important for DISSCo
 1. 2D Image, ca 20MB / Specimen
 2. 3D Image, ca 200GB / Specimen
 
-1. Europe has the opportunity for scientific leadership at a global level
+### Europe has the opportunity for scientific leadership at a global level
 nämner idigbio och ALA
 
 
