@@ -73,8 +73,9 @@ ser ut som swagger ...
 4. molecular sequence data
 
 better data
-1. enrich data with geographical coordinates
+1. enrich data with geographical coordinates (to date ~5% referenced)
 2. linked open data
 
 more clients
 1. implement and publich R client
+
