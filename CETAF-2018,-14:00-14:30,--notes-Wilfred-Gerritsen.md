@@ -48,6 +48,33 @@ polygons encoded in GeoJSON-format
 Mönster:
 base url + Data type {specimen, taxon, multimedia, geo, metadata } + dwca +  service name {query, find, count, getDistinctValues/} + query parameters
 
-example: http://api.biodiversitydata.nl/v2/specimen/
+example: http://api.biodiversitydata.nl/v2/specimen/query/?sex=female
+sen lägger på flera filter efter female med '&'-tecknet ...
 
+'we built a testtool to test queries ...'
 
+visar ett exempel i 'curl'
+
+NBA scratchpad:
+api.biodiversitydata.nl/scratchpad
+
+Finns -> java-client : naturalis.github.io/naturalis_data_api/javadoc/v2/all
+Kommer -> planned R-client (2018)
+
+docs.biodiversitydata.nl
+code is on github, not easily portable ....
+ser ut som swagger ...
+
+### Future directives (2018)
+**more types of data**
+1. host occurence data from waarneming.nl and offer access through NBA
+2. host birds sounds from xeno-canto.org and offer access through NBA
+3. make storage units available
+4. molecular sequence data
+
+better data
+1. enrich data with geographical coordinates
+2. linked open data
+
+more clients
+1. implement and publich R client
