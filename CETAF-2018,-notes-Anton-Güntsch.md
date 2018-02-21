@@ -88,3 +88,7 @@ Fråga från Anton:
 2. Semantic annotation, vilka vill vara med på en workshop i sommar ? pragmatic approach ...
 -- använda studenter , Anton har gjort detta ?
 workshop and do homework
+
+we need more implementation of the full RDF ?
+
+
