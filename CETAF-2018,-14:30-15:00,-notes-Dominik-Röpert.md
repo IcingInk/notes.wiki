@@ -21,6 +21,10 @@ får statistik för 700 labels = gick fort ...
 
 använder 'gamification' , olika nivåer ....
 
+avslutningsvis, conclusions:
+1. project extremely successful
+2. good example for collaboration within ISTC and CETAF
+3. How to continue
 
 # Frågor
 Elspeth har input, hurdles, översättningen har gått bra.
@@ -29,6 +33,6 @@ Elspeth använder en modul i ALA för att få in allmänheten ....
 Both systems are open source ....
 'notes from nature' - alternativ till denna ...
 handlar om att få hjälp med att översätta etiketter ...
-
-
+Synthesis+, project ... installation (control), they can find problematic .... or an online platform ... ?
+Folk kommer och går, får en kärntrupp.
 
