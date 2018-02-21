@@ -32,5 +32,17 @@ DiSSCo
 ## Catalogue of Life in DISSCo
 COL is important for DISSCo
 
+## Global Data standards
+
+1. TDWG
+2. RDA, research data alliance
+3. W3C / OGC 
+
+## One European Collection, DISSCo
+
+
+
+
+
 
 
