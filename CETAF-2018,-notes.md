@@ -66,6 +66,8 @@ harvesting large providers and storingn in blaze works well.
 3. semantic annotation
 4. semantic pilot application
 
+Förslag från Anton: focused workshop before/after the summer break.
+
 ### öppnar upp för en discussion.
 1. hur ska de refererar till detta i publikationer.
 2. vill inte ha långa URL:s i sina publikationer ...
@@ -74,10 +76,15 @@ harvesting large providers and storingn in blaze works well.
 5. pratar om vilken av punkterna ovan har 'highest impact' 
 6. gör man pilot applikationen ("the pilot is the incentive"), så måste man harmonisera ....
 
-Förslag från Anton: focused workshop before/after the summer break.
 fråga om Monitoring: rött och grönt ...
 
 RDF, jag kan implementera endast 1 fält eller implementera alla ABCD-fälten ... men det för oss inte vidare ...
 
 RDF-compliant ? how many, ca. 5st
 CETAF-core .....
+
+Fråga från Anton:
+1. Semantic Pilot application, vilka vill vara med på en workshop i sommar? - ca 7 vill vara.
+2. Semantic annotation, vilka vill vara med på en workshop i sommar ? pragmatic approach ...
+-- använda studenter , Anton har gjort detta ?
+workshop and do homework
