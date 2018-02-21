@@ -3,7 +3,7 @@ http://cetafdigitization.biowikifarm.net/cdig/ISTC_DWG_Meeting_Spring_2018_Copen
 
 ## 20180221, Wedensday.
 
-Nicholas Scharf:
+### Nicholas Scharf:
 Introduction of the natural history museum.
 moved to specify 2yrs ago.
 at the moment passive partners in DINA.
@@ -12,7 +12,7 @@ Martin migrating -> this order : Zoologi, botany, geology.
 A presentation: 
 22 persons.
 
-Anton Güntsch starts
+### Anton Güntsch starts
 - stable ID:s
 -- 14 Implementations.
 - other on the way.
@@ -23,13 +23,13 @@ Anton Güntsch starts
 
 - communication for scientists
 -- how to use stable ids.
--- an article in Nature correspondence (May 2017)
--- standapHerb Working group (Berlin , June 2017)
--- SPNHC (Denver, june 2017)
--- IBC (Shenzen, July 2017)
--- GBIF nodes meeting (Helsinki, sept 2017)
--- EUDAT conference (porto, january 2018)
--- TDCG/SPNHC (Dunedin Aug/Sept 2018)
+1.  an article in Nature correspondence (May 2017)
+1.  standapHerb Working group (Berlin , June 2017)
+1.  SPNHC (Denver, june 2017)
+1.  IBC (Shenzen, July 2017)
+1.  GBIF nodes meeting (Helsinki, sept 2017)
+1.  EUDAT conference (porto, january 2018)
+1.  TDCG/SPNHC (Dunedin Aug/Sept 2018)
 
 Do ? Put it up on google, to sign by cetaf ?
 
@@ -37,5 +37,7 @@ Tools:
 -- Poster and PPT slides available, please use them
 -- ska finnas en film ?  på youtube ... hur hitta den ?
 
-- Identifier 'sprint' (10/2017), url = biowikifarm
+### Identifier 'sprint' (10/2017), url = biowikifarm
+1. Virtual sprint.
+
 
