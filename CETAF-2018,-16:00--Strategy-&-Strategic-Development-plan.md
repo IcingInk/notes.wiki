@@ -18,7 +18,6 @@ jacque and DINA-things. diversity workbench the same, are all part of this.
 vad betyder (3) Ana förklarar, scratchboards 
 linkin specimens to other data ? 
 Detta = taxon level data to specimens ?
-
-
+taxonomic backbone that integrates everything ?
 
 Nämner darwin core and abcd .... 
