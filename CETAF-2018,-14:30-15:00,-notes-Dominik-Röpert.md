@@ -26,6 +26,9 @@ avslutningsvis, conclusions:
 2. good example for collaboration within ISTC and CETAF
 3. How to continue
 
+Gruppen hjälper varandra ....
+
+
 # Frågor
 1. Elspeth har input, hurdles, översättningen har gått bra.
 http://lesherbonautes.mnhn.fr/ ( en plattform ? Elspeth, using it in Synthesis+ ?)
