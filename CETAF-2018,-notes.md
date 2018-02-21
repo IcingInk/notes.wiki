@@ -1,24 +1,25 @@
 # ISTC and DWG, CETAF
 http://cetafdigitization.biowikifarm.net/cdig/ISTC_DWG_Meeting_Spring_2018_Copenhagen
 
-## 20180221, Wedensday.
+# 20180221, Wedensday.
 
-### Nicholas Scharf:
-Introduction of the natural history museum.
-moved to specify 2yrs ago.
-at the moment passive partners in DINA.
-Martin migrating -> this order : Zoologi, botany, geology.
+## Nicholas Scharf:
+1. Introduction of the natural history museum.
+2. moved to specify 2yrs ago.
+3. at the moment passive partners in DINA.
+4. Martin migrating -> this order : Zoologi, botany, geology.
 
 A presentation: 
 22 persons.
 
-### Anton Güntsch starts
-- stable ID:s
--- 14 Implementations.
-- other on the way.
--- RMCA Tervuren / Copenhagen / who else ?
--- Martin informs about Copenhagen, should go live this year - decided on the syntax.
---- should be ready for the cetaf-meeting in autumn ?
+## Anton Güntsch (BGBM) starts
+
+## stable ID:s
+1. 14 Implementations.
+2. other on the way.
+3. RMCA Tervuren / Copenhagen / who else ?
+4. Martin informs about Copenhagen, should go live this year - decided on the syntax.
+5. should be ready for the cetaf-meeting in autumn ?
 -- not just an IT-thing, a political thing ...
 
 - communication for scientists
@@ -41,6 +42,34 @@ Tools:
 1. Virtual sprint.
 2. semantic annotation
 BG Meise : pragmatic workflow for annotating collectors with links to semantic resources.
-experimaentation with geographic information started .... ( more difficult)
+experimentation with geographic information started .... ( more difficult)
+
+3. Topic: specimen catalogue/index
+~ 22 million records in GBIF have GUID:s conforming with CETAF base URL:s
+only a part of them have a redirection to machine readable content implemented
+only partly RDF
+options for harvesting/cataloguing CETAF ID:s
+
+experiments with https://www.blazegraph.com/ triple store, were successful
+harvesting large providers and storingn in blaze works well.
+
+## Synthesis+ (Anton tar upp DINA) - 1 slide-sida.
+### tasks for strengthening the specimen identifiers infrastructure included in NA4.
+1. broadening the implementation base ( focus on networks)
+2. best practices for curators
+3. improve on harmonisation and standardisaton of (RDF) metadata.
+4. monitoring and hardening ...
+
+## ISTC: Next steps
+1. harmonisation, quality of services.
+2. outreach
+3. semantic annotation
+4. semantic pilot application
+
+öppnar upp för en discussion.
+1. hur ska de refererar till detta i publikationer.
+2. vill inte ha långa URL:s i sina publikationer ...
+3. få in 'publishers' ...
+4. citations is just one of the things ...
 
 
