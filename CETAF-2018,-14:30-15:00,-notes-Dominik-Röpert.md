@@ -1,4 +1,5 @@
 # Die Herbonauten (**france** : les herbonautes)
+Freie universität Berlin
 
 project start 2016.
 
@@ -6,5 +7,17 @@ project start 2016.
 1. industrialised digitisation facilities
 2. bottleneck : databasing label information
 3. automated transcription difficult
+
+
+## pratar om 'missons'
+citizen science.
+
+first mission 'Die wilde welt der Chenopodiaceae'
+visar statistik : start= 20170220 - 20170920 ( 3månader) gick fort att få in data ...
+2 workshops där de inbjuder in allmänheten ....
+användarna vill ha något svårare .... '(very) difficult handwriting'
+mission 'von runen und hieroglyphen'
+får statistik för 700 labels = gick fort ...
+
 
 
