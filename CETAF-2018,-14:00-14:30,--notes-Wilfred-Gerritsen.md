@@ -84,3 +84,7 @@ deep learning ?
 ? fråga, when it comes to the API endpoints ... following any specification, additions ... , like the jsonapi.org?
 1.0 is current -> http://jsonapi.org/format/ 
 1.1 is upcoming - http://jsonapi.org/format/upcoming/
+
+
+cetaf is all about agreeing on strategies ....
+anton pratar om web-api:s , swagger is brilliant ... 
