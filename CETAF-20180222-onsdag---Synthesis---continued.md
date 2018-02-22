@@ -19,6 +19,9 @@ Work-package (WP) leaders ...
 3. Joint Research Activities. JRA1=European Loans + Visits System (ELVIS) , JRA2=COllections on Demand (CoD), JRA3
 4. Network activities. NA1, NA2, NA3, NA4, NA5 - pratar om de som leder {TDWG, GBIF, CETAF och så vidare}
 
+
+***
+
 3. JRA1 = **E**uropean **L**oans + **V**isits **S**ystem (**ELVIS**)
 <br> 1.1 Develop an integrated system to support loans, visits, access applications & track output,
 <br> 1.2 tänkte på våran loan-manager , keycloak (bättre dokumentation om hur man använder detta tillsammans med annat)
