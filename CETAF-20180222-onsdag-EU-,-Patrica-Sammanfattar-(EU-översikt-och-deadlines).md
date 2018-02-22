@@ -60,3 +60,6 @@ ISTC/DWG - nästa möte,  in Vienna, nästa år i February.
 Nästa möte om stabila ID, före sommaren enligt Anton - skicka ut ett förslag.
 - ett mindre möte, ca 8-10 personer. Martin föreslår att det ska vara här i Köpenhamn igen.
 
+
+Skicka mail till ana, skriva in fler på listan:
+- per + irene + anders + mig
