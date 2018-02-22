@@ -55,3 +55,7 @@ CETAF: 25/26 , april , general meeting in london
 Geocase portal, Falko.
 http://www.geocase.eu/portal
 Martin -> Fler geologer som borde delta ... här är flertalet biologer ...
+
+ISTC/DWG - nästa möte,  in Vienna, nästa år i February.
+Nästa möte om stabila ID, före sommaren enligt Anton - skicka ut ett förslag.
+- ett mindre möte, ca 8-10 personer.
