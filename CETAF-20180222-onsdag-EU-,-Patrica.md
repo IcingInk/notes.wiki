@@ -1,5 +1,7 @@
 # EU opportunities 
 
+sammanfattning : Projekt och deadlines ...
+
 Slide 
 
 1. General Info FP9
@@ -21,4 +23,10 @@ http://www.iperionch.eu/
 CALL: implementing the European open science cloud
 TOPIC: Connectiong ESFRI infrastructures through cluster projects (**March 2018**)
 tidslinjer
+
+CALL: Information and communication technologies.
+TOPIC : HPC and Big Data enabled Large-scle test-beds and applications - deadline : 14 November 2018
+TOPIC : Cloud computing - deadline : 28 March 2018
+
+borde inte digisam vara här?
 
