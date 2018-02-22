@@ -19,5 +19,6 @@ http://www.iperionch.eu/
 3. Participaton to EOSC
 
 CALL: implementing the European open science cloud
-TOPIC: Connectiong ESFRI infrastructures through cluster projects (March 2018)
+TOPIC: Connectiong ESFRI infrastructures through cluster projects (**March 2018**)
 tidslinjer
+
