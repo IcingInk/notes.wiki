@@ -12,4 +12,18 @@ Overview diagram of the SYNTHESIS
 Work-package (WP) leaders ...
 
 
+## Slide : "Synthesis+ at a glance"
+
+1. aim / mission statement
+2. Access - physical access, virtual access
+3. Joint Research Activities. JRA1=European Loans + Visits System (ELVIS) , JRA2=COllections on Demand (CoD), JRA3
+4. Network activities. NA1, NA2, NA3, NA4, NA5 - pratar om de som leder {TDWG, GBIF, CETAF och så vidare}
+
+1. JRA1 = European Loans + Visits System (ELVIS)
+Develop an integrated system to support loans, visits, access applications & track output,
+- tänkte på våran loan-manager , keycloak (bättre dokumentation om hur man använder detta tillsammans med annat)
+
+
+European Open science cloud , Elvis-system, DISSCO ...
+
 
