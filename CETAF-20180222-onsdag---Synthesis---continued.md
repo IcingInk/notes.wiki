@@ -20,8 +20,8 @@ Work-package (WP) leaders ...
 4. Network activities. NA1, NA2, NA3, NA4, NA5 - pratar om de som leder {TDWG, GBIF, CETAF och så vidare}
 
 1. JRA1 = European Loans + Visits System (ELVIS)
-Develop an integrated system to support loans, visits, access applications & track output,
-- tänkte på våran loan-manager , keycloak (bättre dokumentation om hur man använder detta tillsammans med annat)
+<br> 1.1 Develop an integrated system to support loans, visits, access applications & track output,
+<br> 1.2 tänkte på våran loan-manager , keycloak (bättre dokumentation om hur man använder detta tillsammans med annat)
 
 
 European Open science cloud , Elvis-system, DISSCO ...
