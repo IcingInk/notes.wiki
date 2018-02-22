@@ -51,3 +51,7 @@ minimum standard for the images ? -> resolution and sizes ...
 within icedig there are 5 herbarium .... såsom London + Kew + Paris + xx + xx
 
 CETAF: 25/26 , april , general meeting in london
+
+Geocase portal, Falko.
+http://www.geocase.eu/portal
+Martin -> Fler geologer som borde delta ... här är flertalet biologer ...
