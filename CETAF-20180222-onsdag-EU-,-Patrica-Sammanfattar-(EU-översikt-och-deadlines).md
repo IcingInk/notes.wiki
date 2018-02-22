@@ -36,14 +36,14 @@ next cetaf-meeting in London -> also online meetings (individual calls)
 Anton , science policy people ...
 
 
-## ICEDIG: Sarah Philips from kew ...
+## ICEDIG: Sarah Philips from Kew ...
 
 ### Creating a test dataset of herbarium specimens ..
 
-1. pilot looking at data quality using herbarium specimens
-2. proposal to make these images/data available to all as a test set for many different applications/pilots - good idea?
-3. have you got imaged and transcribed specimens you would be willing to contribute 
-4. # If YES , then please send us your list of imaged and transcribed specimens to select from
+1. Pilot looking at data quality using herbarium specimens
+2. Proposal to make these images/data available to all as a test set for many different applications/pilots - good idea?
+3. Have you got imaged and transcribed specimens you would be willing to contribute 
+4. **If YES** , then please send us your list of imaged and transcribed specimens to select from
 
 if every herbarium gives 200, images completely open using  'CC0' ....
-minimum standard for the images ? -> resolution and sizes ...
+minimum standard for the images ? -> resolution and sizes ... 
