@@ -34,3 +34,11 @@ patrica - teamworks - flooded ...
 
 next cetaf-meeting in London -> also online meetings (individual calls)
 Anton , science policy people ...
+
+
+ICEDIG: Sarah Philips ....
+
+1. pilot looking at data quality using herbarium specimens
+2. proposal to make these images/data available to all as a test set for many different applications/pilots - good idea?
+3. have you got imaged and transcribed specimens you would be willing to contribute 
+4. # If YES , then please send us your list of imaged and transcribed specimens to select from
